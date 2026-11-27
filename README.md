@@ -6,6 +6,12 @@ A mobile-first, offline-capable one-rep max calculator.
 
 Enter a weight and the number of reps you lifted it for. The page estimates your one-rep max and shows the expected weight for every rep count from 1 to 20, along with its percentage of your 1RM.
 
+<p align="center">
+  <img src="screenshots/dark.jpg" width="250" alt="Dark mode: 100 kg for 5 reps gives an estimated 1RM of 115 kg">
+  <img src="screenshots/light.jpg" width="250" alt="Light mode: 225 lb for 8 reps with the Epley formula gives an estimated 1RM of 285 lb">
+  <img src="screenshots/table.jpg" width="250" alt="Rep table for 6 to 20 reps, with the 8-rep row highlighted">
+</p>
+
 ## Features
 
 - **Units:** kg or lb. Switching units converts the weight you entered.
